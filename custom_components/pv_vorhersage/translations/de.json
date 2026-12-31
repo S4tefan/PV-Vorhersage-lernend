@@ -1,0 +1,54 @@
+{
+  "title": "PV Vorhersage lernend",
+  "config": {
+    "step": {
+      "user": {
+        "title": "PV Vorhersage",
+        "description": "Welche Sensoren soll er vergleichen?",
+        "data": {
+          "pv": "Wirkliche PV-Leistung (W)",
+          "meter": "Tageszähler PV (kWh)",
+          "today": "Vorhersage heute",
+          "tomorrow": "Vorhersage morgen",
+          "power": "Vorhersage, Leistung jetzt (W)",
+          "second": "Zweite Vorhersage zum Vergleich"
+        },
+        "data_description": {
+          "power": "Freiwillig. Damit lernt der Sensor gleich aus den letzten Tagen.",
+          "pv": "Der Sensor für die ganze Anlage.",
+          "second": "Freiwillig, etwa pvnode: der Sensor „Leistungsprognose aktuell“ für die ganze Anlage.",
+          "meter": "Freiwillig. Damit stimmt der Vergleich pro Tag genau mit dem Wechselrichter überein. Gelernt wird weiter mit der Leistung."
+        }
+      },
+      "reconfigure": {
+        "title": "PV Vorhersage",
+        "description": "Welche Sensoren soll er vergleichen?",
+        "data": {
+          "pv": "Wirkliche PV-Leistung (W)",
+          "meter": "Tageszähler PV (kWh)",
+          "today": "Vorhersage heute",
+          "tomorrow": "Vorhersage morgen",
+          "power": "Vorhersage, Leistung jetzt (W)",
+          "second": "Zweite Vorhersage zum Vergleich"
+        },
+        "data_description": {
+          "power": "Freiwillig. Damit lernt der Sensor gleich aus den letzten Tagen.",
+          "pv": "Der Sensor für die ganze Anlage.",
+          "second": "Freiwillig, etwa pvnode: der Sensor „Leistungsprognose aktuell“ für die ganze Anlage.",
+          "meter": "Freiwillig. Damit stimmt der Vergleich pro Tag genau mit dem Wechselrichter überein. Gelernt wird weiter mit der Leistung."
+        }
+      }
+    },
+    "error": {
+      "no_hours": "Dieser Sensor liefert keine Vorhersage je Stunde.",
+      "same": "Hier gehört der Sensor für morgen hinein.",
+      "no_power": "Hier gehört ein Leistungssensor in W oder kW hinein.",
+      "no_curve": "Dieser Sensor liefert keine Liste mit Zeit und Leistung.",
+      "no_energy": "Hier gehört ein Zähler in kWh hinein."
+    },
+    "abort": {
+      "reconfigure_successful": "Gespeichert.",
+      "single_instance_allowed": "Ist schon eingerichtet."
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "title": "Learning PV forecast",
+  "config": {
+    "step": {
+      "user": {
+        "title": "PV forecast",
+        "description": "Which sensors should be compared?",
+        "data": {
+          "pv": "Actual PV power (W)",
+          "meter": "Daily PV meter (kWh)",
+          "today": "Forecast today",
+          "tomorrow": "Forecast tomorrow",
+          "power": "Forecast, power now (W)",
+          "second": "Second forecast to compare"
+        },
+        "data_description": {
+          "power": "Optional. Lets the sensor learn from recent days right away.",
+          "pv": "The sensor for the whole system.",
+          "second": "Optional, e.g. pvnode: the current power forecast sensor for the whole system.",
+          "meter": "Optional. Makes the daily comparison match the inverter. Learning still uses power."
+        }
+      },
+      "reconfigure": {
+        "title": "PV forecast",
+        "description": "Which sensors should be compared?",
+        "data": {
+          "pv": "Actual PV power (W)",
+          "meter": "Daily PV meter (kWh)",
+          "today": "Forecast today",
+          "tomorrow": "Forecast tomorrow",
+          "power": "Forecast, power now (W)",
+          "second": "Second forecast to compare"
+        },
+        "data_description": {
+          "power": "Optional. Lets the sensor learn from recent days right away.",
+          "pv": "The sensor for the whole system.",
+          "second": "Optional, e.g. pvnode: the current power forecast sensor for the whole system.",
+          "meter": "Optional. Makes the daily comparison match the inverter. Learning still uses power."
+        }
+      }
+    },
+    "error": {
+      "no_hours": "This sensor has no hourly forecast.",
+      "same": "Choose the sensor for tomorrow.",
+      "no_power": "Choose a power sensor in W or kW.",
+      "no_curve": "This sensor has no list of times and power.",
+      "no_energy": "Choose an energy meter in kWh."
+    },
+    "abort": {
+      "reconfigure_successful": "Saved.",
+      "single_instance_allowed": "Already configured."
+    }
+  }
+}

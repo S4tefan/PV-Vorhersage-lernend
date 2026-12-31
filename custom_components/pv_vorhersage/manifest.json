@@ -1,0 +1,14 @@
+{
+  "domain": "pv_vorhersage",
+  "name": "PV Vorhersage lernend",
+  "after_dependencies": ["recorder", "sun"],
+  "codeowners": ["@S4tefan"],
+  "config_flow": true,
+  "documentation": "https://github.com/S4tefan/PV-Vorhersage-lernend",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/S4tefan/PV-Vorhersage-lernend/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.2.0"
+}
